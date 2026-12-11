@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!--
+  ================== TASK 1 : Welcome to My Website ==================
+  البيانات الشخصية متكتبة خلاص (الاسم والكود بتاعك).
+  لو حبيت تغيرهم، هما في 3 أماكن بس في الملف ده:
+    1) سطر "Hello! My name is ..." في قسم About Me
+    2) Name في قسم Student Information
+    3) ID في قسم Student Information
+  (والاسم كمان في آخر صفحة registration.html تحت "Created by")
+  متغيرش أي حاجة تانية، ومتنسخش الملف من زميلك.
+  ===================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to My Website</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #eef3f9;
+    font-family: "Times New Roman", Times, serif;
+    color: #1a1a1a;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #eef3f9;
+    padding-bottom: 30px;
+  }
+  .banner {
+    background: #1F3864;
+    color: #ffffff;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 12px 10px;
+    margin: 0;
+  }
+  .subtitle {
+    text-align: center;
+    color: #2f5fb3;
+    font-size: 14px;
+    margin: 10px 0 4px;
+  }
+  .rule {
+    border: 0;
+    border-top: 1px solid #b8c1cc;
+    margin: 8px 26px 0;
+  }
+  h2 {
+    color: #1F3864;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 20px 26px 6px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #b8c1cc;
+  }
+  p {
+    margin: 10px 26px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .name {
+    color: #1F3864;
+    font-weight: bold;
+  }
+  .green {
+    color: #1f7a35;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+  mark {
+    background: #ffff00;
+    padding: 0 1px;
+  }
+  del {
+    color: #4a4a4a;
+  }
+  .box {
+    background: #9ba5b0;
+    margin: 0 26px;
+    padding: 6px 10px;
+    color: #1F3864;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .box ol, .box ul {
+    margin: 2px 0 2px 18px;
+    padding: 0;
+  }
+  .box li {
+    margin: 1px 0;
+  }
+  dl {
+    margin: 0 26px;
+    padding: 8px 10px;
+    background: #dbe4ee;
+  }
+  dt {
+    color: #1f4fa8;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 15px;
+  }
+  dd {
+    margin: 2px 0 8px 42px;
+    font-size: 15px;
+  }
+  .links {
+    text-align: center;
+    margin: 22px 26px 10px;
+  }
+  .links a {
+    display: inline-block;
+    margin: 6px 0;
+    padding: 2px 6px;
+    font-size: 15px;
+  }
+  .link-google {
+    background: #dbe8fb;
+    color: #1a4fbf;
+    text-decoration: underline;
+  }
+  .link-youtube {
+    background: #cc0000;
+    color: #ffffff;
+    text-decoration: underline;
+  }
+  .link-registration {
+    background: #1f7a35;
+    color: #ffffff;
+    text-decoration: underline;
+    border: 2px solid #e8763a;
+    border-radius: 8px;
+    padding: 6px 14px;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1 class="banner">Welcome to My Website</h1>
+  <div class="subtitle">My Personal Student Profile</div>
+  <hr class="rule">
+
+  <h2>About Me</h2>
+  <p>
+    Hello! My name is <span class="name">Mohamed Hazem Elhoshy</span>. I am a <b>Computer Science</b> student.
+    I love <i>Web Development</i> and <i>Programming</i>.
+  </p>
+  <p>
+    My favorite subject is <span class="green">HTML</span>. I am learning <mark>Web Development</mark> . Welcome to my profile!
+  </p>
+  <p>
+    Old Skill: <del>Basic HTML</del>. New Skill: <span class="green">Advanced HTML</span>.
+  </p>
+  <p>
+    Water Formula: H<sub>2</sub>O<br>
+    Math Example: X<sup>2</sup>
+  </p>
+
+  <h2>Student Information</h2>
+  <div class="box">
+    Name: Mohamed Hazem Elhoshy<br>
+    Age: 21<br>
+    Department: IT<br>
+    University: New Assiut Technological University<br>
+    ID: 2413250
+  </div>
+
+  <h2>My Daily Activities</h2>
+  <div class="box">
+    <ol>
+      <li>Wake up</li>
+      <li>Go to University</li>
+      <li>Study Programming</li>
+      <li>Practice HTML</li>
+    </ol>
+  </div>
+
+  <h2>My Hobbies</h2>
+  <div class="box">
+    <ul>
+      <li>Reading</li>
+      <li>Coding</li>
+      <li>Watching Movies</li>
+      <li>Traveling</li>
+    </ul>
+  </div>
+
+  <h2>My Technical Skills</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Used to create web pages.</dd>
+    <dt>CSS</dt>
+    <dd>Used to style web pages.</dd>
+    <dt>JavaScript</dt>
+    <dd>Used to make web pages interactive.</dd>
+  </dl>
+
+  <h2>Useful Links</h2>
+  <div class="links">
+    <a class="link-google" href="https://www.google.com" target="_blank">Google</a><br>
+    <a class="link-youtube" href="https://www.youtube.com" target="_blank">YouTube</a><br>
+    <a class="link-registration" href="registration.html">Registration</a>
+  </div>
+
+</div>
+</body>
+</html>

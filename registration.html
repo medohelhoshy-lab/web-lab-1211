@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!--
+  ================== TASK 2 : Student Registration ==================
+  الصفحة دي مربوطة بالصفحة الأولى (index.html) عن طريق لينك "Registration".
+  الاسم متكتب خلاص في آخر الصفحة عند "Created by".
+  الفورم نفسه بيسيبه فاضي زي الملف، لأنه هو اللي بيتسجل عليه.
+  ==================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: "Times New Roman", Times, serif;
+    color: #1a1a1a;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 18px 34px;
+  }
+  h1 {
+    color: #800080;
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 16px 0 14px;
+  }
+  .panel {
+    background: #b6c4d6;
+    padding: 14px 12px 22px;
+  }
+  .panel h2 {
+    color: #1F3864;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 0 0 14px 4px;
+  }
+  .form {
+    text-align: center;
+  }
+  .avatar {
+    display: block;
+    margin: 6px auto 14px;
+    background: #ffffff;
+    padding: 8px;
+  }
+  label.field {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 10px 0 3px;
+  }
+  input[type="text"], input[type="email"], input[type="password"], input[type="tel"] {
+    width: 210px;
+    max-width: 78vw;
+    padding: 2px 4px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13px;
+    border: 1px solid #7a7a7a;
+    background: #ffffff;
+  }
+  input.age {
+    width: 60px;
+  }
+  input[type="date"] {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13px;
+    padding: 1px 2px;
+  }
+  .choices {
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .choices label {
+    margin: 0 6px;
+  }
+  .file-row {
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  .buttons {
+    margin-top: 18px;
+  }
+  button {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 14px;
+    color: #ffffff;
+    border: 1px solid #4a4a4a;
+    padding: 3px 12px;
+    margin: 0 3px;
+    cursor: pointer;
+  }
+  .btn-register { background: #3b5bdb; font-weight: bold; }
+  .btn-clear    { background: #8a8a8a; }
+  .thanks {
+    background: #1F3864;
+    color: #ffffff;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 7px 10px;
+    margin-top: 18px;
+  }
+  .created {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>Student Registration</h1>
+
+  <div class="panel">
+    <h2>Registration Form</h2>
+
+    <form class="form" action="#" method="post">
+
+      <svg class="avatar" width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ring" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#e040a0"/>
+            <stop offset="50%" stop-color="#a05bd0"/>
+            <stop offset="100%" stop-color="#2ec5f0"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="44" fill="none" stroke="url(#ring)" stroke-width="5"
+                stroke-dasharray="240 40" stroke-linecap="round" transform="rotate(-25 60 60)"/>
+        <circle cx="60" cy="47" r="15" fill="none" stroke="url(#ring)" stroke-width="5"/>
+        <path d="M32 92c4-16 14-24 28-24s24 8 28 24" fill="none" stroke="url(#ring)"
+              stroke-width="5" stroke-linecap="round"/>
+        <circle cx="97" cy="70" r="4" fill="url(#ring)"/>
+      </svg>
+
+      <label class="field" for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name">
+
+      <label class="field" for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email">
+
+      <label class="field" for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter password">
+
+      <label class="field" for="age">Age:</label>
+      <input type="text" class="age" id="age" name="age">
+
+      <label class="field" for="birth">Birth Date:</label>
+      <input type="date" id="birth" name="birth">
+
+      <label class="field" for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter phone number">
+
+      <label class="field">Gender:</label>
+      <div class="choices">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </div>
+
+      <label class="field">Skills:</label>
+      <div class="choices">
+        <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+        <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+        <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+      </div>
+
+      <label class="field" for="cv">Upload CV:</label>
+      <div class="file-row">
+        <input type="file" id="cv" name="cv">
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="btn-register">Register</button>
+        <button type="reset" class="btn-clear">Clear</button>
+      </div>
+
+    </form>
+  </div>
+
+  <div class="thanks">Thank You For Visiting My Website!</div>
+  <div class="created">Created by: Mohamed Hazem Elhoshy | 2026</div>
+
+</div>
+</body>
+</html>
